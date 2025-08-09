@@ -1,0 +1,62 @@
+{
+  "name": "Create Google Sheet",
+  "nodes": [
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -128,
+        16
+      ],
+      "id": "75f438b7-2060-4a65-9e7c-509ad859b9c4",
+      "name": "When clicking ‘Execute workflow’"
+    },
+    {
+      "parameters": {
+        "resource": "spreadsheet",
+        "title": "this is a Test",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.6,
+      "position": [
+        80,
+        16
+      ],
+      "id": "3e2d23ae-71bc-49c2-b344-081b5a6742b7",
+      "name": "Create spreadsheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "20kCzrKJFJuLLt9I",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "When clicking ‘Execute workflow’": {
+      "main": [
+        [
+          {
+            "node": "Create spreadsheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "a97ac855-c9c9-4452-b769-c12d017ab900",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "4ac47b3fe13bf4889153fa3a85b1fc1233328149eb2336c00aca786b25e3379a"
+  },
+  "id": "DLyX2iecVrG8M1j1",
+  "tags": []
+}
